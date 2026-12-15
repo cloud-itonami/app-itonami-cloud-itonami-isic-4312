@@ -1,0 +1,86 @@
+{
+  "ontologyRid": "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-isic-431-v1",
+  "ontologyApiName": "cloudItonamiAppItonamiCloudItonamiIsic4312",
+  "ontologySha256": "b6a3c4e2484f815da85d28cec9165a386350217991e980b52bdfa25e55ce7b45",
+  "ontologyMetadataSha256": "98974adbce1f010c2f8856c7f54e8649fac4aa2ef060ddd91b4c6f3e8100fc3d",
+  "sdkTreeSha256": "408fdd9ed7286b5478a982a7def208a4ac36e43001ffb39f04b7f59fa69145fe",
+  "fileCount": 19,
+  "files": [
+    {
+      "path": "sdk/OntologyMetadata.ts",
+      "sha256": "75313e65dfe1a2d3169d1c140de369fdd8abb55d766397f29b9b6dfcf4ad69b1"
+    },
+    {
+      "path": "sdk/index.ts",
+      "sha256": "13d4d592789b13b96fe20d04472b9d716dd211eab071c29152c823c94de362c4"
+    },
+    {
+      "path": "sdk/ontology/actions.ts",
+      "sha256": "820c4935005a41587f7b0c349e1d16b1dfb024ebe9c708fe38241d2f1f381244"
+    },
+    {
+      "path": "sdk/ontology/actions/dispatchOperatorNotification.ts",
+      "sha256": "985ac4164c5e84d43f0956f7e69f1c465e2b9c8374d9754abf22939aebbe8c40"
+    },
+    {
+      "path": "sdk/ontology/actions/logSoilSample.ts",
+      "sha256": "2e25c56c7e50ea37c009f19059a51cb88c20b73d74b903431622b980ecae0ff0"
+    },
+    {
+      "path": "sdk/ontology/actions/recordUtilityLocate.ts",
+      "sha256": "143bbe6e86ebe3078e60f0c66aefa0f5cf5070e1be68a5dedfa16d03fb0e1cf5"
+    },
+    {
+      "path": "sdk/ontology/actions/renderGovernorDecision.ts",
+      "sha256": "8f812327ad1ddeb14441f7d0e44dad9255abb3aefd7f134c749d8d3cab19a047"
+    },
+    {
+      "path": "sdk/ontology/actions/submitExcavationProposal.ts",
+      "sha256": "b45e539bdd4458f81b7cf99c8b17fdcd94b2b8310f6009969ed81f45c1d59968"
+    },
+    {
+      "path": "sdk/ontology/agents.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/interfaces.ts",
+      "sha256": "880015bae18831f601d8d4b2bac91a534e2cc2b1b79c6e75658dbf90cf86e3b5"
+    },
+    {
+      "path": "sdk/ontology/interfaces/DomainGovernedArtifact.ts",
+      "sha256": "882d581164675b68031c2ff1337a7388b4a1935f4815265928e2949eed84ef6f"
+    },
+    {
+      "path": "sdk/ontology/objects.ts",
+      "sha256": "4bd040e987af6a48c35ab138a5de723fa5d08ce94d4a183ffdac4a6e383fd2f8"
+    },
+    {
+      "path": "sdk/ontology/objects/ExcavationProposal.ts",
+      "sha256": "31f25a87887dd1e2c44e5978fd2fa11173424d29c026984221b06e0ddb7734a4"
+    },
+    {
+      "path": "sdk/ontology/objects/GovernorGateDecision.ts",
+      "sha256": "78b1e013aff0fe9e152bf3f06f30000adc7c46956946bdc91756292fc5f749d5"
+    },
+    {
+      "path": "sdk/ontology/objects/OperatorNotification.ts",
+      "sha256": "51971b8e22589657b493521198fa5438d42e0f8623f9261c17a05de30e268c17"
+    },
+    {
+      "path": "sdk/ontology/objects/SitePreparationProject.ts",
+      "sha256": "b72d56002a57cdb03ad80603ace43d4b315e2377b807f6838d7ae7f74f64de94"
+    },
+    {
+      "path": "sdk/ontology/objects/SoilSampleRecord.ts",
+      "sha256": "1ec323f5a4378949aa1007c7014a635d0087f5ce1dbfe2b8c08b8f2698bf3ff8"
+    },
+    {
+      "path": "sdk/ontology/objects/UtilityLocateRecord.ts",
+      "sha256": "5f4cbeb19cad20c80577f3041d82b8dada2911af14d4902dd7e86db9e92e2a79"
+    },
+    {
+      "path": "sdk/ontology/queries.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    }
+  ]
+}
