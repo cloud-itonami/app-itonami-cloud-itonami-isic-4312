@@ -1,22 +1,16 @@
-export {
-  dispatchOperatorNotification,
-  logSoilSample,
-  recordUtilityLocate,
-  renderGovernorDecision,
-  submitExcavationProposal,
-} from './ontology/actions.js';
+export { confirmTaxonomyScheme, recordCrosswalkEdge, registerConceptNode } from './ontology/actions.js';
 export * as $Actions from './ontology/actions.js';
 export {} from './ontology/agents.js';
 export * as $Agents from './ontology/agents.js';
 export { DomainGovernedArtifact } from './ontology/interfaces.js';
 export * as $Interfaces from './ontology/interfaces.js';
 export {
-  ExcavationProposal,
-  GovernorGateDecision,
-  OperatorNotification,
-  SitePreparationProject,
-  SoilSampleRecord,
-  UtilityLocateRecord,
+  RepositoryAnchor,
+  Isic4312ConceptNode,
+  Isic4312CrosswalkEdge,
+  Isic4312Receipt,
+  Isic4312SchemeEntry,
+  BunruiTaikeiScheme,
 } from './ontology/objects.js';
 export * as $Objects from './ontology/objects.js';
 export {} from './ontology/queries.js';

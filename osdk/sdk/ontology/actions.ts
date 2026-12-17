@@ -1,5 +1,3 @@
-export { dispatchOperatorNotification } from './actions/dispatchOperatorNotification.js';
-export { logSoilSample } from './actions/logSoilSample.js';
-export { recordUtilityLocate } from './actions/recordUtilityLocate.js';
-export { renderGovernorDecision } from './actions/renderGovernorDecision.js';
-export { submitExcavationProposal } from './actions/submitExcavationProposal.js';
+export { confirmTaxonomyScheme } from './actions/confirmTaxonomyScheme.js';
+export { recordCrosswalkEdge } from './actions/recordCrosswalkEdge.js';
+export { registerConceptNode } from './actions/registerConceptNode.js';
